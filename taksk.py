@@ -1,5 +1,5 @@
 import anthropic
-client = anthropic.Anthropic(api_key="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")
+client = anthropic.Anthropic(api_key="YOUR_API_KEY_HERE")
 tasks = []
 
 while True:
